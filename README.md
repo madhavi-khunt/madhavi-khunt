@@ -201,12 +201,11 @@ alt="Top Languages"
 <div align="center">
 
 <img
-src="https://github-readme-activity-graph.vercel.app/graph?username=madhavi-khunt&theme=tokyo-night&hide_border=true&area=true"
+src="https://gitshine.com/graph?username=madhavi-khunt&theme=tokyo-night&hide_border=true&area=true"
 alt="GitHub Activity Graph"
 />
 
 </div>
-
 
 
 ## 🎯 Current Focus
